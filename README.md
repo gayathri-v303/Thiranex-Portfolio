@@ -34,7 +34,11 @@ Developed a database management system to maintain blood donor details, blood av
 - JavaScript
 
 ## Portfolio Website
-[Visit My Live Portfolio](https://gayathri-v303.github.io/Thiranex-Portfolio/)
+[Visit My Live Portfolio](https://gayathri-v303.github.io/Thiranex-Portfolio/) 
+
+## Portfolio Preview
+
+![My Portfolio](portfolio-preview.png)
 
 ## Contact
 Feel free to connect with me through my portfolio's Contact section.
