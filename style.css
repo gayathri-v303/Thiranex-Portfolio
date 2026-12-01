@@ -248,8 +248,11 @@ nav ul li a:hover {
 }
 
 .contact-details a {
-    color: #a78bfa;
-    text-decoration: none;
+    color: #ffffff;
+    background-color: #6d28d9;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: underline;
 }
 
 .contact-details a:hover {
@@ -425,4 +428,100 @@ nav a {
 
 nav a:hover {
     color: #a78bfa;
+}
+/* Accessibility: Visible Keyboard Focus */
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #a78bfa;
+    outline-offset: 4px;
+}
+/* Accessible Contact Form */
+.contact-form {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.contact-form div {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #a78bfa;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+/* Skip Navigation Link */
+.skip-link {
+    position: absolute;
+    top: -50px;
+    left: 10px;
+    background: #a78bfa;
+    color: #000;
+    padding: 10px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+/* Accessibility: Improve Text Contrast */
+
+button,
+.contact-form button {
+    background-color: #6d28d9;
+    color: #ffffff;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    border: 2px solid #6d28d9;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #555555;
+}
+/* GitHub Link Contrast */
+.project-card a {
+    color: #ffffff;
+    background-color: #6d28d9;
+    padding: 10px 16px;
+    border-radius: 6px;
+    display: inline-block;
+    text-decoration: none;
+}
+/* Contact Form Label Contrast */
+.contact-form label {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    background-color: #ffffff;
+    color: #1f1f1f;
+    border: 2px solid #6d28d9;
+}
+main a {
+    color: #ffffff;
+    background-color: #6d28d9;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: underline;
 }
