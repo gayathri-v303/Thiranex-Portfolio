@@ -1,6 +1,28 @@
-/* General page styling */
+/* Project 2 - CSS Variables */
+
+:root {
+    --bg-color: #0f0f1a;
+    --card-color: #1a1a2e;
+    --primary-color: #8b5cf6;
+    --accent-color: #a78bfa;
+    --text-color: #ffffff;
+    --secondary-text: #d1d1d1;
+    --border-color: #6d28d9;
+}/* Light Theme Variables */
+
+[data-theme="light"] {
+    --bg-color: #f5f3ff;
+    --card-color: #ffffff;
+    --primary-color: #6d28d9;
+    --accent-color: #7c3aed;
+    --text-color: #1f1f1f;
+    --secondary-text: #222222;
+    --border-color: #6d28d9;
+    --skill-heading-color: #6d28d9;
+    --skill-text-color: #1f1f1f;
+}/* General page styling */
 body {
-    background-color: #171923;
+    background-color: var(--bg-color);
     font-family: Arial, sans-serif;
     text-align: center;
     margin: 0;
@@ -46,13 +68,14 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
     padding: 15px 50px;
-    background-color: #202333;
+    background-color: var(--card-color);
 }
 
 /* Logo */
 .logo {
-    color: #a78bfa;
+    color: var(--primary-color);
     font-size: 26px;
 }
 
@@ -78,25 +101,25 @@ nav ul li a:hover {
 .about-section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #202333;
+    background-color: var(--card-color);
     margin-top: 40px;
 }
 
 /* About Heading */
-.about-section h2 {
-    color: #a78bfa;
+.about-section h1 {
+    color: var(--primary-color);
     font-size: 35px;
 }
 
 /* About Subheading */
-.about-section h3 {
-    color: white;
+.about-section h2 {
+    color: var(--primary-color);
     font-size: 24px;
 }
 
 /* About Paragraph */
 .about-section p {
-    color: #d1d5db;
+    color: var(--secondary-text);
     font-size: 17px;
     line-height: 1.8;
     max-width: 700px;
@@ -111,12 +134,12 @@ nav ul li a:hover {
 .skills-section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #171923;
+    background-color: var(--card-color);
 }
 
 /* Skills Heading */
 .skills-section h2 {
-    color: #a78bfa;
+    color: var(--primary-color);
     font-size: 35px;
 }
 
@@ -129,18 +152,18 @@ nav ul li a:hover {
 
 /* Skills Container */
 .skills-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0, 220px));
     justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    gap: 12px;
     max-width: 900px;
     margin: auto;
 }
 
 /* Individual Skill Cards */
 .skill-card {
-    background-color: #202333;
-    width: 200px;
+    background-color: var(--card-color);
+    width: 220px;
     padding: 20px;
     border-radius: 12px;
     border: 1px solid #8b5cf6;
@@ -149,70 +172,72 @@ nav ul li a:hover {
 
 /* Skill Name */
 .skill-card h3 {
-    color: #a78bfa;
+    color: var(--skill-heading-color,#a78bfa);
     font-size: 24px;
 }
 
 /* Skill Description */
 .skill-card p {
-    color: white;
+    color: var(--skill-text-color,#ffffff);
     font-size: 15px;
 }
 
 /* Hover Effect */
 .skill-card:hover {
     transform: translateY(-8px);
-    background-color: #30364d;
+    background-color: var(--card-color);
 }
 /* Projects Section */
 .projects-section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #202333;
+    background-color: var(--card-color);
 }
 
 .projects-section h2 {
-    color: #a78bfa;
+    color: var(--primary-color);
     font-size: 35px;
 }
 
 .projects-intro {
-    color: #d1d5db;
+    color: var(--secondary-text);
     font-size: 17px;
     margin-bottom: 35px;
 }
 
 .projects-container {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0, 1fr));
     gap: 25px;
     max-width: 1000px;
     margin: auto;
 }
 
 .project-card {
-    background-color: #171923;
-    width: 250px;
+    background-color: var(--card-color);
+    width: 100%;
     padding: 25px;
     border-radius: 12px;
     border: 1px solid #8b5cf6;
     transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
-.project-card h3 {
-    color: #a78bfa;
+.project-card h2 {
+    color: var(--primary-color);
     font-size: 22px;
 }
 
 .project-card p {
-    color: #d1d5db;
+    color: var(--secondary-text);
     font-size: 15px;
     line-height: 1.7;
 }
 
 .project-card span {
-    color: white;
+    color: var(--secondary-text);
     font-size: 14px;
 }
 
@@ -224,16 +249,16 @@ nav ul li a:hover {
 .contact-section {
     padding: 60px 20px;
     text-align: center;
-    background-color: #171923;
+    background-color: var(--card-color);
 }
 
-.contact-section h2 {
-    color: #a78bfa;
+.contact-section h1 {
+    color: var(--primary-color);
     font-size: 35px;
 }
 
 .contact-section > p {
-    color: #d1d5db;
+    color: var(--secondary-text);
     font-size: 17px;
     line-height: 1.8;
 }
@@ -243,7 +268,7 @@ nav ul li a:hover {
 }
 
 .contact-details p {
-    color: white;
+    color: var(--text-color);
     font-size: 17px;
 }
 
@@ -260,14 +285,14 @@ nav ul li a:hover {
 }
 /* Footer Section */
 .footer {
-    background-color: #202333;
+    background-color: var(--card-color);
     text-align: center;
     padding: 20px;
     margin-top: 30px;
 }
 
 .footer p {
-    color: #d1d5db;
+    color: var(--secondary-text);
     font-size: 14px;
     line-height: 1.6;
 }/* Mobile Responsive Design */
@@ -286,12 +311,17 @@ nav ul li a:hover {
 
 .home-image {
     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .profile-avatar {
     width: 200px;
     height: 200px;
     max-width: 80%;
+    object-fit: cover;
+    border-radius: 50% ;
 }
 
     /* Navigation */
@@ -319,6 +349,7 @@ nav ul li a:hover {
 
     #home h1 {
         font-size: 32px;
+        color: var(--primary-color);
     }
 
     #home h2 {
@@ -423,11 +454,12 @@ html {
 }
 /* Navigation hover effect */
 nav a {
+    color: var(--text-color);
     transition: color 0.3s ease;
 }
 
 nav a:hover {
-    color: #a78bfa;
+    color: var(--primary-color);
 }
 /* Accessibility: Visible Keyboard Focus */
 a:focus-visible,
@@ -508,7 +540,7 @@ button,
 }
 /* Contact Form Label Contrast */
 .contact-form label {
-    color: #ffffff;
+    color: var(--text-color);
     font-weight: bold;
 }
 
@@ -524,4 +556,113 @@ main a {
     padding: 8px 12px;
     border-radius: 6px;
     text-decoration: underline;
+}
+.download-btn {
+    display: inline-block;
+    background-color: #6d28d9;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: underline;
+    font-weight: bold;
+}
+/* Project 2 - Responsive Layout Foundation */
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+}
+/* Tablet Responsive Design */
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    .projects-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+/* Project 2 - CSS Grid Layout */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: 0 auto;
+}
+/* Mobile Project Layout */
+
+@media screen and (max-width: 768px) {
+    .projects-container {
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+    .skills-container {
+    grid-template-columns: 1fr;
+    width: 90%;
+}
+}
+#contact-heading {
+    color: var(--primary-color) !important;
+}
+[data-theme="light"] .contact-section > p {
+    color: #222222 !important;
+}
+#projects-heading {
+    color: var(--primary-color) !important;
+}
+/* Home Page Theme Colors */
+
+#home h1,
+#home h2 {
+    color: var(--primary-color);
+}
+
+#home p {
+    color: var(--secondary-text);
+}
+/* Skills Section Theme Colors */
+
+.skills-section h1 {
+    color: var(--primary-color);
+}
+
+.skills-section > p {
+    color: var(--secondary-text);
+}
+/* Fix Navigation Text in Light Mode */
+
+[data-theme="light"] nav a {
+    color: #1f1f1f !important;
+}
+
+[data-theme="light"] nav a:hover {
+    color: var(--primary-color) !important;
+}
+[data-theme="light"] .project-card h2 {
+    color: #4c1d95 !important;
+}
+.profile-avatar {
+    display: block;
+    width: 250px;
+    height: 250px;
+    max-width: 80%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
 }
